@@ -1,0 +1,11 @@
+                                         iDroid Solutions                                              
+                                      ---------------------                                            
+Employee       First name       Last Name       Gross salary       Deductions       Net salary         
+Number                                                                                                 
+-------------------------------------------------------------------------------------------------------
+31718          PHILLIP          LENNOX         $57200.00            $19164.20          $38035.80
+31718          PHILLIP          LENNOX         $57200.00            $19164.20          $38035.80
+31718          PHILLIP          LENNOX         $57200.00            $19164.20          $38035.80
+31718          PHILLIP          LENNOX         $57200.00            $19164.20          $38035.80
+31718          PHILLIP          LENNOX         $57200.00            $19164.20          $38035.80
+31713          PHILLIdddddP          LENNddOX         $546000.00            $289822.49          $256177.51
